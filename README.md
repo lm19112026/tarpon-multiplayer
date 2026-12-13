@@ -1,7 +1,9 @@
-# Mangrove Multiplayer
+# Tarpon Multiplayer
 
-An experimental multiplayer layer for the [Mangrove](https://github.com/lm19112026/mangrove) runtime: a game
-server, a client DLL that Mangrove loads, headless bots, a console window and the wire protocol they share.
+<sub>Formerly Mangrove Multiplayer; renamed on 13 December 2026 together with the main project. Internal names (`mangrove-pe`, `mangrove-mp-api`, `MANGROVE_MP`) stay for now.</sub>
+
+An experimental multiplayer layer for the [Tarpon](https://github.com/lm19112026/tarpon) runtime: a game
+server, a client DLL that Tarpon loads, headless bots, a console window and the wire protocol they share.
 
 ## Status
 
@@ -12,7 +14,7 @@ this repository.
 
 ## License
 
-GPL-3.0-or-later (see `LICENSE`). `mm-game` links `mangrove-pe` from the Mangrove repository, which is GPL-3.0.
+GPL-3.0-or-later (see `LICENSE`). `mm-game` links `mangrove-pe` from the Tarpon repository, which is GPL-3.0.
 
 ## Build
 
@@ -49,7 +51,7 @@ Console window (optional, shows logs and per-client statistics of all parts):
 
 ## Client switch
 
-Mangrove loads the client DLL through one environment variable:
+Tarpon loads the client DLL through one environment variable:
 
     MANGROVE_MP="<path of mm_client.dll>;server=192.0.2.10:30120;name=player1;console=127.0.0.1:30199"
 
@@ -65,8 +67,8 @@ once in the log. All options default to off. See `docs/switches.md` for every ke
 | `mm-sim` | clock synchronisation, snapshot interpolation and lag compensation |
 | `mm-server` | the 20 Hz authoritative server: sessions, interest management, validation, vehicles, world state |
 | `mm-bot` | headless bots and route record/replay; used for load and latency tests |
-| `mm-client` | the client DLL loaded by Mangrove through `MANGROVE_MP` (net thread, per-frame tick, proxies) |
-| `mangrove-mp-api` | the C ABI between Mangrove and the client DLL |
+| `mm-client` | the client DLL loaded by Tarpon through `MANGROVE_MP` (net thread, per-frame tick, proxies) |
+| `mangrove-mp-api` | the C ABI between Tarpon and the client DLL |
 | `mm-game` | tools that read per-build game data supplied by the user (memory scanner, pointer chains, native discovery) |
 | `mm-log` | log forwarding and wire format for the console window |
 | `mm-console` | native desktop window (egui) that shows logs and statistics of all parts |
